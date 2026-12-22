@@ -31,7 +31,7 @@ Add the following lines to your project `Cargo.toml` file:
 
 ```toml
 [dependencies]
-txtai = { version = "9.15" }
+txtai = { version = "9.16" }
 tokio = { version = "0.2", features = ["full"] }
 ```
 
